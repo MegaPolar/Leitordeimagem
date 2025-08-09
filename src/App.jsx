@@ -45,7 +45,7 @@ function App() {
       const formData = new FormData()
       formData.append('file', selectedFile)
 
-      const response = await fetch('/api/process-form', {
+      const response = await fetch("https://recognizer-backendleitor.onrender.com/api/process-form", {
         method: 'POST',
         body: formData
       })
